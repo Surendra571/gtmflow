@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-brand: #F97316;
+    --color-brand-hover: #EA580C;
+    --color-brand-light: #FFEDD5;
+    --color-bg: #FFF7ED;
+    --color-card: #FFFFFF;
+    --color-text: #1C1917;
+    --color-text-secondary: #78716C;
+    --color-border: #E7E5E4;
+    --color-success: #16A34A;
+    --color-warning: #D97706;
+    --color-error: #DC2626;
+    --color-info: #2563EB;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Manrope", "Inter", system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #F97316;
+    outline-offset: 2px;
+  }
+}
